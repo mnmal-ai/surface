@@ -2,8 +2,8 @@ packages:
   - "packages/*"
 
 catalog:
-  "@biomejs/biome": "^2.5.15"
-  "@mnmal-ai/substrate-config": "1.0.0-alpha.0"
+  "@biomejs/biome": "2.6.4"
+  "@mnmal-ai/substrate-config": "1.2.1"
   "@types/node": "^26.6.4"
   "@types/react": "^19.2.0"
   ink: "^8.0.0"
@@ -16,4 +16,4 @@ catalog:
 
 minimumReleaseAge: 1440
 minimumReleaseAgeExclude:
-  - '@mnmal-ai/substrate-config@1.0.0-alpha.0'
+  - '@mnmal-ai/substrate-config@1.2.1'

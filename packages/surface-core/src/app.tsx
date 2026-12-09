@@ -440,6 +440,7 @@ export function createApp(opts: AppOptions): {
   const anchored = opts.anchored === true;
   const fs = resolveFullscreen(opts.fullscreen, process.env.SURFACE_FULLSCREEN);
 
+  // biome-ignore lint/correctness/noComponentHookFactories: createApp runs once per app, so this component is defined once and keeps its state
   function App({ columns, rows }: AppProps): ReactElement {
     const { exit } = useApp();
     // The terminal as it is now, re-read on resize so views re-render at the new size.

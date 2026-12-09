@@ -1,8 +1,8 @@
 {
-  "$schema": "https://biomejs.dev/schemas/2.5.15/schema.json",
+  "$schema": "https://biomejs.dev/schemas/2.6.4/schema.json",
   "vcs": { "enabled": true, "clientKind": "git", "useIgnoreFile": true },
   "files": {
-    "includes": ["**", "!**/dist", "!**/*.tsbuildinfo"]
+    "includes": ["**", "!**/dist", "!**/*.tsbuildinfo", "!**/*.{yml,yaml,md}"]
   },
   "formatter": {
     "enabled": true,
