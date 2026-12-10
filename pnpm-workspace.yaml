@@ -16,4 +16,4 @@ catalog:
 
 minimumReleaseAge: 1440
 minimumReleaseAgeExclude:
-  - '@mnmal-ai/substrate-config@1.2.1'
+  - "@mnmal-ai/substrate-config@1.2.1 || 1.2.2"
