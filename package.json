@@ -18,7 +18,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "catalog:",
-    "@mnmal-ai/substrate-config": "1.2.2",
+    "@mnmal-ai/substrate-config": "1.3.0",
     "typescript": "catalog:"
   },
   "packageManager": "pnpm@12.28.0",
